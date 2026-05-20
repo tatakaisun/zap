@@ -13,7 +13,10 @@ Blazing fast, structured, leveled logging in Go.
 
 ## Installation
 
-`go get -u go.uber.org/zap`
+`go get go.uber.org/zap@latest`
+
+Run this from within your Go module. If you're starting a new project, run
+`go mod init <module>` first.
 
 Note that zap only supports the two most recent minor versions of Go.
 
